@@ -35,3 +35,6 @@ out/
 
 ### VS Code ###
 .vscode/
+
+### 비밀 값 (0-5) ###
+secret.properties
